@@ -1,4 +1,4 @@
-<img width="1382" height="827" alt="3web" src="https://github.com/user-attachments/assets/d32d4884-958a-487e-8c6c-b0720e3cc352" />### EX9 Preprocessing on Twitter Data using Rapidminer
+### EX9 Preprocessing on Twitter Data using Rapidminer
 ### DATE: 06/12/2026
 ### Reg No:212225220011
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
