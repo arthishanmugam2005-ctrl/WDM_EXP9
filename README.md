@@ -27,7 +27,7 @@ for this purpose.
 
 
 ### Output:
-<img width="1170" height="817" alt="1web" src="https://github.com/user-attachments/assets/2463745b-3637-45ea-9eaf-7003b4ba5630" />
+<img width="936" height="648" alt="Screenshot 2026-12-07 142803" src="https://github.com/user-attachments/assets/01e21805-8730-4150-a61d-466aba9ea928" />
 <img width="1168" height="821" alt="2web" src="https://github.com/user-attachments/assets/f5b2fb07-bfd0-41ea-b7be-b14b90cb664e" />
 <img width="1382" height="827" alt="3web" src="https://github.com/user-attachments/assets/b3bf3c17-333d-4e12-8d6c-a889d95cd1c0" />
 
